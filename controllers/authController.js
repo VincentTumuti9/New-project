@@ -106,7 +106,7 @@ export const loginUser = async (req, res) => {
             { expiresIn: '1d' }
         );
 
-        res.status(200).json({
+        return res.status(200).json({
             message: 'Login successful',
             token,
             user: {
